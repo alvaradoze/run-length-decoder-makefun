@@ -1,8 +1,8 @@
 # Fastest Run-Length Decoder
 
-![make.fun](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8?repo=alvaradoze%2Frun-length-decoder-makefun)
-![make.fun rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8?repo=alvaradoze%2Frun-length-decoder-makefun&type=rank)
-![make.fun reward](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8?repo=alvaradoze%2Frun-length-decoder-makefun&type=reward)
+![make.fun](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8.svg)
+![make.fun rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/alvaradoze/run-length-decoder-makefun/rank.svg)
+![make.fun reward](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/alvaradoze/run-length-decoder-makefun/reward.svg)
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8).
 
